@@ -31,6 +31,12 @@ If _plot definition_ is omitted it will be interpreted as `plots:standard` which
 
 So an absolute minimum for a plot type could be `- basic &a`.
 
+> [!CAUTION]
+> **Never remove plot type entries from that list AFTER you already created plots!**   
+> Plots without plot type may still be loaded but won't do anything and also prevent claiming of other plots if that invalid plot is already claimed.   
+>    
+> Even renaming is considered removing as the plot types are identified by their name!
+
 > [!WARNING]  
 > While you may reuse one color multiple times for multiple plot types, reuse of names is NOT allowed and will lead to errors.
 > Also you can't use names that reuse the same first character as other plot types are already using!
