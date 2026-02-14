@@ -48,6 +48,14 @@ It's advised to combine it with the Public feature as claiming isn't useful with
 
 The Public feature disallows claiming and also setting the owner with _setowner_ subcommand.
 
+## Has To Be Bought feature
+
+The Has To Be Bought feature forces plot pricing on corresponding plots, otherwise they can't be claimed.
+The **setowner** subcommand may ignore this feature.
+
+> [!NOTE]  
+> If _plot pricing_ is disabled in config, plots with this feature will become unclaimable!
+
 ## Limit Accessible feature
 
 The Limit Accessible feature defines actions that are permissible on such plots that would otherwise be blocked in the plot world.   
