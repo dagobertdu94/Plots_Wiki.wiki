@@ -15,14 +15,15 @@ Currently there are 6 plot definitions by default:
 * plots:rentable
 * plots:public
 * plots:sandbox
-* plots:hotel (WIP)
-* plots:hotel_room (WIP)
+* plots:hotel (_WIP ; currently unavailable_)
+* plots:hotel_room (_WIP ; currently unavailable_)
 
 ## Standard plot definition
 
-The standard plot definition defines the default behaviour that will also be used if no plot definition was set for the given plot type.
+The standard plot definition defines the default behaviour that will also be used if no plot definition was set for any plot type.
 It can be set with `plots:standard`.
 Standard plots may be sold to other players if the server config also allows this feature.
+You may also set an owner forcefully for such plots if the config allows this feature.
 
 ## Rentable plot definition
 
@@ -30,18 +31,20 @@ The rentable plot definition works like the standard plot definition but it allo
 The rent timer may be extended multiple times, depending on the server config.
 It can be set with `plots:rentable`.
 
+Such plots can't be sold to other players and also can't forcefully set an owner!
+
 > [!WARNING]  
 > When the plot is freed, it will clear all plot data and reset it to the state as the plot was created.
 > As any containers and houses may still be present, the previous owner will instantly lose access to them if the rent timer expires!
 
 ## Public plot definition
 
-The public plot definition disallows any claiming but may allow some activities that would otherwise be blocked in the plot world, like fishing and using boats.
+Plots can't be claimed by any player, but they allow some activities that may otherwise blocked in the plot world, like fishing and entering boats.
 It can be set with `plots:public`.
 
 ## Sandbox plot definition
 
-Just like the public plot definition, the sandbox definition disallows claiming.
+Just like the public plot definition, plots of this definition can't be claimed.
 Additionally it allows any construction and destruction, as any protection is disabled on such plots.
 It can be set with `plots:sandbox`.
 
@@ -54,13 +57,14 @@ It can be set with `plots:sandbox`.
 > The Hotel definition is still WIP and may not work as intended yet!
 
 The hotel definition allows the creation of hotel rooms which can then be rented by other players.
-The rent from the hotel rooms will be earned by the owner of the hotel plot.
+The rent from hotel rooms will be earned by the owner of the hotel plot.
 Hotel plots may be sold to other players if the server config also allows this feature.
 It can be set with `plots:hotel`.
 
 > [!NOTE]  
-> Hotel plots can't be claimed like other plot definitions, they have to be set up as forsale to be claimable.
-> Even when the hotel plot isn't owned.
+> Hotel plots can only be claimed if a plot price was set for them!
+> Also Hotel Room plots will work even when the parent Hotel plot is unowned.
+> On such Hotel plots any earned rent will instead be voided.
 
 ## Hotel Room plot definition
 
@@ -72,4 +76,4 @@ Except the fact it has to be created on a hotel plot, it works the same as the r
 It can be set with `plots:hotel_room`.
 
 > [!NOTE]  
-> If the corresponding hotel plot is unowned, then any earned rent is instead voided.
+> Also Plot Properties can't be changed on Hotel Room plots to prevent unintended destruction or any unintended behaviour!
