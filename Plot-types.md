@@ -11,7 +11,7 @@ The simplest example would be using plot types for different sized plots.
 ## Permissions
 
 Plot types declare a permission any player must have to be able to claim a plot of a given type, as long as the plot type allows claiming at all.   
-Plot type permissions are constructed with `plots.type` followed by the plot type name, for example `plots.type.basic` for the `basic` plot type.
+Plot type permissions are constructed with `plots.type.` followed by the plot type name, for example `plots.type.basic` for the `basic` plot type.
 
 ## Usage
 
