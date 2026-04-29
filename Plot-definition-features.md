@@ -50,6 +50,10 @@ The Public feature disallows claiming and also setting the owner with _setowner_
 
 ## Has To Be Bought feature
 
+> [!IMPORTANT]  
+> The Has To Be Bought feature was added in the v1.25 update of Plots!
+> It isn't available in previous versions.
+
 The Has To Be Bought feature forces plot pricing on corresponding plots, otherwise they can't be claimed.
 The **setowner** subcommand may ignore this feature.
 
